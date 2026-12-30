@@ -1,25 +1,51 @@
-# Bon Accord Psychology
+# Bon Accord Psychology & Health
 
 > Psychotherapy in Rotterdam for English- and Chinese-speaking expats and international students. Provided by Tak Tsun (Edmund) Lo, a Rotterdam-based clinical psychologist with research training in Hong Kong and the Netherlands.
 
-Bon Accord Psychology (also: Bon Accord Psycholoog, Bon Accord Psychological Services) is a solo clinical-psychology practice based in Rotterdam, the Netherlands. The practice serves English-, Cantonese-, and Mandarin-speaking adults — primarily expats and international students — in person in Rotterdam and online. Areas of focus include depression, anxiety, anger, grief, and other emotional difficulties, using Emotion-Focused Therapy (EFT), EMDR, and CBT.
+Bon Accord Psychology & Health (also: Bon Accord Psychological Services) is a solo clinical-psychology practice based in Rotterdam, the Netherlands. The practice serves English-, Cantonese-, and Mandarin-speaking adults — primarily expats and international students — in person in Rotterdam and online. Areas of focus include depression, anxiety, anger, grief, and other emotional difficulties, using Emotion-Focused Therapy (EFT), EMDR, and CBT.
 
 The practitioner, Edmund Lo, is registered as Psychologist NIP (NL, registration 247500) and as a Clinical Psychologist on the HKSAR Department of Health Accredited Register (HK, registration 204344). He holds a PhD in Developmental Psychopathology from Radboud University and a Master in Clinical Psychology from The Chinese University of Hong Kong. He is also an EFT- and EMDR-trained therapist and an active researcher in emotion dynamics and adolescent mental health.
 
 ## Core pages
 
-- [Homepage](https://www.bonaccordpsycholoog.nl/): overview, approach, services, fees, FAQ, contact.
-- [Qualifications](https://www.bonaccordpsycholoog.nl/qualifications): credentials, training, work history, peer-reviewed publications, talks.
-- [Approach](https://www.bonaccordpsycholoog.nl/approach): therapeutic approach (personalised, planned, daily-life-focused, science-based, supportive, secure-and-private).
-- [Scope of Practice](https://www.bonaccordpsycholoog.nl/scope): who the practice serves and what falls outside scope.
-- [Fees & Reimbursement](https://www.bonaccordpsycholoog.nl/fees-reimbursement): per-session fees, intake price, reimbursement notes.
-- [Privacy](https://www.bonaccordpsycholoog.nl/privacy): GDPR statement and NIP code references.
-- [Credits](https://www.bonaccordpsycholoog.nl/credits): site attributions.
+- [Home](https://www.bonapsychology.nl/) Psychotherapy in Rotterdam, self-help resources, talks and workshops, and contact details.
+- [Psychotherapy Service](https://www.bonapsychology.nl/psychotherapy/) Mental health concerns, living across cultures and what to expect in therapy.
+- [Talks & Workshops](https://www.bonapsychology.nl/talks-workshops/) Formats and topics for different groups, past events and how to arrange a session.
+- [Self-Help](https://www.bonapsychology.nl/self-help/) Mental health myths and facts, exercises and ways to support yourself or someone you love.
+- [Self-Assessment](https://www.bonapsychology.nl/self-help/self-assessment/) Choose a questionnaire, learn how to interpret the results and find help.
+- [About Bon Accord and Dr. Edmund Lo](https://www.bonapsychology.nl/about/) The practice's care philosophy and its founder's background, qualifications and publications.
+- [Our Approaches](https://www.bonapsychology.nl/approach/) How CBT, emotion-focused therapy and EMDR are used in psychotherapy.
+- [Scope of Practice](https://www.bonapsychology.nl/scope/) Concerns Dr. Lo treats and the limits of the service.
+- [Fees & Reimbursement](https://www.bonapsychology.nl/fees-reimbursement/) Session fees, surcharges, reimbursement and referrals.
+- [Confidentiality and Privacy](https://www.bonapsychology.nl/privacy/) How the practice handles personal information and website privacy.
+- [Credits](https://www.bonapsychology.nl/credits/) Sources for code, photographs and the world map.
+- [FAQ](https://www.bonapsychology.nl/faq/) Questions about appointments, scope of practice, workshops and self-assessment.
+
+## Therapeutic approaches
+
+- [Daily-Life Focused](https://www.bonapsychology.nl/approach/daily-life-focused/) How therapy relates to everyday life.
+- [Research-informed](https://www.bonapsychology.nl/approach/research-informed/) How research informs treatment.
+- [tDCS for depression](https://www.bonapsychology.nl/approach/tdcs/) Evidence and guidance on home use of transcranial direct current stimulation.
+- [tDCS for depression in Chinese](https://www.bonapsychology.nl/approach/tdcs-zh/) Chinese-language information on tDCS for depression.
+
+## Self-assessments
+
+- [Generalized anxiety self-assessment](https://www.bonapsychology.nl/self-help/self-assessment/anxiety/) GAD-7 questionnaire and results.
+- [Depression self-assessment](https://www.bonapsychology.nl/self-help/self-assessment/depression/) PHQ-9 questionnaire and results.
+- [Grief after a death self-assessment](https://www.bonapsychology.nl/self-help/self-assessment/grief/) TGI-SR+ questionnaire and results.
+- [Work-related burnout self-assessment](https://www.bonapsychology.nl/self-help/self-assessment/burnout/) BAT-12 questionnaire and results.
+
+## Research behind the self-assessments
+
+- [Generalized anxiety (GAD-7)](https://www.bonapsychology.nl/self-help/self-assessment/anxiety/science-behind/)
+- [Depression (PHQ-9)](https://www.bonapsychology.nl/self-help/self-assessment/depression/science-behind/)
+- [Grief after a death (TGI-SR+)](https://www.bonapsychology.nl/self-help/self-assessment/grief/science-behind/)
+- [Work-related burnout (BAT-12)](https://www.bonapsychology.nl/self-help/self-assessment/burnout/science-behind/)
 
 ## Key facts
 
 - Practitioner: Tak Tsun (Edmund) Lo — Clinical Psychologist (NL: NIP; HK: Accredited Register)
-- Trade names: Bon Accord Psychology, Bon Accord Psycholoog, Bon Accord Psychological Services
+- Trade names: Bon Accord Psychology & Health, Bon Accord Psychological Services
 - Address: Mathenesserdijk 412K, 3026GV Rotterdam, Netherlands
 - Email: info@bonaccordpsycholoog.nl
 - Languages: English, Cantonese, Mandarin
@@ -30,5 +56,5 @@ The practitioner, Edmund Lo, is registered as Psychologist NIP (NL, registration
 
 ## Optional
 
-- [Sitemap](https://www.bonaccordpsycholoog.nl/sitemap-index.xml)
-- [robots.txt](https://www.bonaccordpsycholoog.nl/robots.txt)
+- [Sitemap](https://www.bonapsychology.nl/sitemap.xml)
+- [robots.txt](https://www.bonapsychology.nl/robots.txt)
