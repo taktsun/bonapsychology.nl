@@ -17,7 +17,13 @@ The practitioner, Edmund Lo, is registered as Psychologist NIP (NL, registration
 - [Our Approaches](https://www.bonapsychology.nl/approach/) How CBT, emotion-focused therapy and EMDR are used in psychotherapy.
 - [Scope of Practice](https://www.bonapsychology.nl/scope/) Concerns Dr. Lo treats and the limits of the service.
 - [Fees & Reimbursement](https://www.bonapsychology.nl/fees-reimbursement/) Session fees, surcharges, reimbursement and referrals.
+- [Confidentiality and Privacy](https://www.bonapsychology.nl/privacy/) How the practice handles personal information and website privacy.
 - [FAQ](https://www.bonapsychology.nl/faq/) Questions about appointments, scope of practice, workshops and self-assessment.
+
+## Features of Services
+
+- [tDCS for depression](https://www.bonapsychology.nl/approach/tdcs/) Evidence and guidance on home use of transcranial direct current stimulation.
+- [tDCS for depression in Chinese](https://www.bonapsychology.nl/approach/tdcs-zh/) Chinese-language information on tDCS for depression.
 
 ## Self-assessments
 
@@ -25,6 +31,7 @@ The practitioner, Edmund Lo, is registered as Psychologist NIP (NL, registration
 - [Depression self-assessment](https://www.bonapsychology.nl/self-help/self-assessment/depression/) PHQ-9 questionnaire and results.
 - [Grief after a death self-assessment](https://www.bonapsychology.nl/self-help/self-assessment/grief/) TGI-SR+ questionnaire and results.
 - [Work-related burnout self-assessment](https://www.bonapsychology.nl/self-help/self-assessment/burnout/) BAT-12 questionnaire and results.
+
 
 ## Key facts
 
